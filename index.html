@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>예고장은 이미 보냈습니다</title>
+<meta name="description" content="크루의 남자들과 큰손을 털어라. 아무도 다치지 않게. 호수 끝의 지어낸 도시 베르니스, 문 닫은 소극장을 은신처로 쓰는 설계자 도둑이 되는 여성향 케이퍼 로맨스.">
+<style>
+:root{--bg:#0d2328;--panel:#13323a;--ink:#efe7d6;--dim:#a9b8b4;--lamp:#e8a640;--wax:#a3302b;--cream:#f1e8d3;--news:#2a2520;--line:#24474f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg) linear-gradient(180deg,#173b42 0,#0d2328 420px);color:var(--ink);font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.75;word-break:keep-all}
+a{color:var(--lamp)}
+.serif{font-family:"Noto Serif KR","Nanum Myeongjo","Batang",serif}
+#gate{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#1b3e45 0,#081619 70%);transition:opacity .9s}
+#gate.gone{opacity:0;pointer-events:none}
+.env{position:relative;width:min(400px,88vw);aspect-ratio:3/2;background:linear-gradient(160deg,#f6eedb,#e6d9bb);border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.7);perspective:900px}
+.env .flap{position:absolute;left:0;top:0;width:100%;height:58%;background:linear-gradient(180deg,#ece0c4,#dccca8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease;z-index:3}
+.env .from{position:absolute;left:1.1rem;bottom:.9rem;color:#6b5e48;font-size:.82rem;letter-spacing:.08em}
+.env .to{position:absolute;right:1.2rem;bottom:2.2rem;color:#3c342a;font-size:.92rem;letter-spacing:.06em}
+.seal{position:absolute;left:50%;top:58%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#c9463e,#8e2622 62%,#6f1b18);box-shadow:0 3px 8px rgba(0,0,0,.45),inset 0 0 0 5px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;z-index:4;transition:transform .5s,opacity .5s}
+.seal svg{width:34px;height:34px}
+.note{position:absolute;left:8%;right:8%;top:14%;padding:1rem .9rem;background:#fbf7ec;color:#2a2520;text-align:center;font-size:1.05rem;line-height:1.6;box-shadow:0 4px 12px rgba(0,0,0,.25);opacity:0;transform:translateY(20%);transition:transform .8s ease .35s,opacity .6s ease .35s;z-index:2}
+.note small{display:block;margin-top:.4rem;color:#7a6c58;font-size:.78rem;letter-spacing:.1em}
+#gate.open .flap{transform:rotateX(180deg)}
+#gate.open .seal{transform:scale(1.25);opacity:0}
+#gate.open .note{opacity:1;transform:translateY(-58%);z-index:5}
+#open{position:absolute;left:50%;bottom:-4.2rem;transform:translateX(-50%);min-height:44px;padding:0 1.6rem;border:1px solid var(--lamp);border-radius:6px;background:rgba(13,35,40,.8);color:var(--lamp);font:inherit;font-size:1rem;cursor:pointer;white-space:nowrap}
+#open:hover,#open:focus-visible{background:var(--lamp);color:var(--bg)}
+#gate.open #open{opacity:0;pointer-events:none}
+header{position:relative;padding:3.8rem 1rem 2.2rem;text-align:center}
+.hub{position:absolute;top:.6rem;left:.6rem;z-index:2;display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:0 .85rem;border:1px solid currentColor;border-radius:6px;font-size:.95rem;line-height:1;text-decoration:none;color:var(--lamp);background:rgba(13,35,40,.6)}
+.hub svg{width:17px;height:20px;flex:none}
+.hub:hover,.hub:focus-visible{color:var(--bg);background:var(--lamp)}
+.front{max-width:720px;margin:0 auto;padding:1.1rem 1.4rem 1.3rem;background:var(--cream);color:var(--news);box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.sign{border-top:3px double var(--news);border-bottom:1px solid var(--news);padding:.25rem 0;letter-spacing:.22em;font-size:.9rem;color:#5a4f42}
+h1{font-size:clamp(1.8rem,6vw,3rem);margin:.7rem 0 .4rem;color:var(--news);letter-spacing:.01em;line-height:1.25}
+h1 small{display:block;font-size:.6em;color:var(--wax);margin-top:.15rem}
+h1 i{display:inline-block;transform:rotate(-6deg);font-style:normal}
+.tag{font-size:1.12rem;margin:.4rem 0;border-top:1px solid #b9ab92;padding-top:.6rem}
+.nums{color:#6b5e4c;font-size:.9rem;margin:.2rem 0 0}
+nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem .9rem;padding:.55rem .8rem;background:rgba(13,35,40,.95);border-top:3px solid var(--lamp);border-bottom:1px solid var(--line);font-size:.95rem}
+nav a{text-decoration:none;color:var(--ink);padding:.25rem 0}
+nav a:hover{color:var(--lamp)}
+.play{display:inline-flex;align-items:center;min-height:40px;padding:0 1rem;border:1px solid var(--lamp);border-radius:6px;color:var(--bg);background:var(--lamp);text-decoration:none}
+.play.off{background:transparent;color:var(--dim);border-color:var(--dim);cursor:default}
+main{max-width:920px;margin:0 auto;padding:0 1.1rem 3rem}
+section{padding:2.4rem 0 .6rem;border-bottom:1px solid var(--line)}
+h2{color:var(--lamp);font-size:1.4rem;letter-spacing:.04em;margin:0 0 1rem}
+h2::before{content:"";display:inline-block;width:.85rem;height:.85rem;margin-right:.55rem;background:radial-gradient(circle at 38% 34%,#c9463e,var(--wax) 65%);border-radius:50%;vertical-align:-.05rem;box-shadow:0 0 0 2px rgba(163,48,43,.35)}
+h3{margin:1.4rem 0 .2rem}
+h3 .en{margin-left:.6rem;font-size:.72rem;letter-spacing:.18em;color:var(--dim);font-weight:400}
+.fdesc{color:var(--dim);margin:.1rem 0 .8rem;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.person{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--fc,var(--lamp));padding:.8rem 0 .8rem}
+.pimg{display:block;width:100%;height:auto;margin-bottom:.6rem}
+.person>div,.person>p,.person>span{margin-left:.9rem;margin-right:.9rem}
+.pname{font-size:1.1rem;font-weight:700}.age{color:var(--dim);font-size:.85rem;margin-left:.45rem;font-weight:400}
+.roman{color:var(--dim);font-size:.72rem;letter-spacing:.14em}
+.role{font-size:.9rem;margin:.2rem 0}
+.cond{font-size:.82rem;color:var(--dim)}
+.q{margin:.4rem 0;color:#e4dccb;font-size:.93rem}
+.love{display:inline-block;font-size:.75rem;color:var(--lamp);border:1px solid rgba(232,166,64,.55);border-radius:3px;padding:0 .4rem}
+.facs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:.8rem}
+.facs article{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--fc);padding:.8rem 1rem}
+.facs h3{margin:0 0 .3rem;font-size:1.05rem}
+.facs p{margin:.2rem 0;font-size:.92rem}
+.facs .who{color:var(--dim);font-size:.85rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:.6rem;list-style:none;padding:0;margin:.8rem 0 1.2rem;counter-reset:s}
+.steps li{position:relative;background:var(--cream);color:var(--news);padding:.9rem .9rem .8rem;counter-increment:s;font-size:.92rem;line-height:1.6}
+.steps li::before{content:counter(s);position:absolute;top:-.7rem;right:.7rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--wax);color:#f6eedb;font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;font-size:1.08rem;margin-bottom:.2rem}
+.form{background:var(--cream);color:var(--news);padding:1rem 1.2rem;font-family:"D2Coding","Courier New",monospace;font-size:.92rem;white-space:pre-line;border-left:6px solid var(--wax);max-width:520px}
+code.ln{display:block;background:#0a1c20;border:1px solid var(--line);padding:.5rem .7rem;font-family:"D2Coding","Courier New",monospace;font-size:.85rem;color:#d9d1bf;white-space:pre-wrap;word-break:break-all;margin:.3rem 0 .2rem}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+td,th{border-bottom:1px solid var(--line);padding:.45rem .4rem;vertical-align:top}
+th{color:var(--lamp);text-align:left;white-space:nowrap}
+ul.ladder{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;padding:0;margin:1rem 0}
+ul.ladder li{display:flex;flex-direction:column;align-items:center;min-width:3.6rem;padding:.4rem .2rem;background:var(--panel);border:1px solid var(--line)}
+.em{font-size:1.5rem}.lb{font-size:.8rem;color:var(--dim)}
+.key{font-size:.9rem;color:var(--dim)}
+.enter{text-align:center;padding:2.6rem 0}
+.enter .play{min-height:52px;font-size:1.1rem;padding:0 2rem}
+footer{text-align:center;color:var(--dim);font-size:.85rem;padding:2rem 1rem}
+footer .last{color:var(--ink);font-size:1rem}
+footer .hubline a{display:inline-flex;align-items:center;min-height:44px;padding:0 .6rem;color:var(--lamp)}
+@media (max-width:420px){.seal{width:52px;height:52px;margin:-26px 0 0 -26px}.env .to{font-size:.8rem}}
+@media (prefers-reduced-motion:reduce){.env .flap,.seal,.note,#gate{transition:none}}
+body{text-align:justify}
+</style></head><body>
+<div id="gate"><div class="env">
+<div class="flap"></div>
+<div class="note serif">오늘 밤, 이 페이지를 가져가겠습니다.<small>예고장</small></div>
+<div class="seal" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M17 4.5l2.9 8.4 8.9.2-7.1 5.4 2.6 8.5L17 21.9 9.7 27l2.6-8.5-7.1-5.4 8.9-.2z" fill="none" stroke="#f0c9a8" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+<div class="to serif">베르니스, 이 페이지를 여는 분께</div>
+<div class="from">발신 · 앙코르 극장</div>
+<button id="open" type="button">봉인 뜯기</button>
+</div></div>
+<header><a class="hub" href="https://quinnlee2001.github.io/"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M2 23V2.5h13V23M1 23h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/><circle cx="11.6" cy="13" r="1.5" fill="currentColor"/></svg>다른 이야기 보기</a>
+<div class="front">
+<div class="sign serif">『베르니스 석간』 1면</div>
+<h1 class="serif">예고장은<small><i>이미</i> 보냈습니다</small></h1>
+<p class="tag">크루의 남자들과 큰손을 털어라. 아무도 다치지 않게.</p>
+<p class="nums">등장인물 20명 · 상태창 수치 4종 · 엔딩 10종 · 여성향 케이퍼 로맨스</p>
+</div>
+</header>
+<nav><a href="#world">베르니스</a><a href="#heist">한탕 네 단계</a><a href="#factions">진영</a><a href="#places">다니실 곳</a><a href="#people">등장인물</a><a href="#start">시작하는 법</a><a href="#stats">상태창</a><a href="#bond">관계의 변화</a><a href="#do">할 수 있는 일</a><a class="play off" aria-disabled="true">공개 예정</a></nav>
+<main>
+<section id="world"><h2>자유시 베르니스</h2>
+<p>알프스 기슭, 큰 호수 끝에 붙은 작은 도시국가입니다. 옛날에는 소금과 금화가 지나는 길목이었고, 지금은 돈이 지나는 길목입니다. 구시가는 운하로 갈라져 다리가 아흔 개이고, 운하 위로 수상택시와 쓰레기 수거선이 다닙니다. 휴대폰도 관제 카메라도 있는 지금 시대입니다. 돈은 옛 금화 이름 그대로 '두카트'라고 부릅니다.</p>
+<p>이 도시의 큰손들은 그림을 사서 벽에 걸지 않습니다. 호수 섬에 있는 세금 없는 미술품 창고, 자유항에 넣어 두고 '보관증'만 사고팝니다. 은행은 그 보관증을 담보로 돈을 빌려줍니다. 그래서 이 도시에서 가장 비싼 그림들은 아무도 보지 못합니다.</p>
+<p>이 도시엔 오래된 낭만도 하나 있습니다. 진짜 도둑은 훔치기 전에 예고장을 보냅니다. 30년 전 '한밤의 큐레이터'가 그랬다는 소문이 돌지만, 신문에는 한 줄도 실리지 않았습니다.</p>
+<p>당신은 이 도시에서 막 이름을 내려는 설계자 도둑입니다. 운하 거리 끝, 문 닫은 소극장 앙코르를 은신처로 빌렸습니다. 특기는 하나뿐이고, 나머지는 사람으로 메웁니다. 크루 후보들은 당신에게서 몫과 무대를, 형사는 첫 체포를, 큰손들은 쓸 만한 장갑을, 경쟁 도둑단은 삼킬 상대를 봅니다. 거리는 30년 만의 예고장을 기다립니다.</p></section>
+<section id="heist"><h2>한탕 네 단계</h2>
+<p>한탕마다 표적과 실행 날이 정해져 있습니다. 그날 밤까지 앞의 세 단계를 채우세요. 단계는 당신이 넘기고, 앞 단계로 돌아가도 됩니다.</p>
+<ol class="steps">
+<li><b>정보</b>다섯 조각을 모읍니다. 경비, 동선, 내부 사람, 표적, 도주로. 소문, 뒷조사, 변장 정찰, 사람 만나기로 한 조각씩 채웁니다.</li>
+<li><b>인력</b>표적마다 필요한 자리가 있습니다. 첫 한탕은 셋. 크루 후보를 찾아가 섭외하고, 이번 실행에 넣을 사람을 고릅니다.</li>
+<li><b>준비</b>장비, 위장 신분, 리허설, 도주로. 하나에 하루 안팎이 걸리고 돈이 듭니다. 리허설은 앙코르 무대 위에서 합니다.</li>
+<li><b>실행</b>그날 밤. 정보, 인력, 준비에서 빈칸 하나가 실행 중 틀어지는 일 하나가 됩니다. 틀어진 일은 크루와 즉흥으로 메웁니다. 결과는 성공, 절반, 실패 셋 중 하나입니다.</li>
+</ol>
+<p><b>예고장</b>은 준비 단계에서 보낼지 정합니다. 보내면 경비가 하나 늘고 형사가 현장에 나타납니다. 한탕은 어려워지지만 이름이 나고, 다음 날 신문 1면이 바뀝니다. 안 보내도 됩니다.</p>
+<p>끝나면 몫을 나누고, 흔적과 알리바이를 정리하고, 쉬는 날을 하루 이상 보냅니다. 한탕은 넷이고 갈수록 커집니다. 첫 표적은 <b>갤러리 오브리</b>입니다. 볼피 경매장의 의뢰로, 개막 파티가 열리는 밤 그림 〈호수의 아침〉을 가져오면 6,000두카트를 받습니다.</p></section>
+<section id="factions"><h2>진영</h2>
+<div class="facs">
+<article style="--fc:#cda55f"><h3>앙코르 크루</h3><p>당신과 무대 기술자 요스트, 그리고 섭외로 들어오는 아홉. 크루는 여덟까지입니다.</p><p class="who">바라는 것: 깔끔한 한탕, 공평한 몫<br>당신을 보는 법: 조건을 맞춰 줄 설계자인가</p></article>
+<article style="--fc:#96aac8"><h3>시경과 보험</h3><p>혼자 남은 미술품 도난 전담반장과 호숫가 상호보험 조사관.</p><p class="who">바라는 것: 체포 / 보상금 아끼기<br>당신을 보는 법: 첫 체포감 / 훔친 것을 돌려받을 창구</p></article>
+<article style="--fc:#c25a55"><h3>렌디트 앤드 파트너스</h3><p>'자산 회수 컨설팅'을 내건 도둑 회사. 신사 도둑의 예고장을 비효율이라고 비웃습니다.</p><p class="who">바라는 것: 분기 실적, 시장 독점<br>당신을 보는 법: 인수할 신생 업체</p></article>
+<article style="--fc:#5a968c"><h3>자유항 이사회</h3><p>경매장 대표, 은행 상속자, 자유항 경비 책임자.</p><p class="who">바라는 것: 보관증 값, 조용함<br>당신을 보는 법: 쓸 장갑, 나중엔 막아야 할 도둑</p></article>
+<article style="--fc:#6ea5cd"><h3>운하 거리</h3><p>분실물 보관소장, 사교면 칼럼니스트, 미술관 복원가.</p><p class="who">바라는 것: 저마다 다름<br>당신을 보는 법: 단골, 이야깃거리, 오랜만의 예고장</p></article>
+</div></section>
+<section id="places"><h2>다니실 곳</h2>
+<table><tr><th>앙코르 극장</th><td>은신처. 객석 120석과 붉은 막, 무대 위 작전판(칠판과 도면), 분장실.</td></tr>
+<tr><th>분실물 보관소</th><td>시청 지하. 번호표 달린 선반 미로와 마고의 창구, 목요일 경매, 일감판. 장물이 '분실물'로 들어와 '주인 없는 물건'으로 나갑니다.</td></tr>
+<tr><th>호텔 라운지 은방울</th><td>호숫가의 오래된 호텔. 큰손들의 소문이 모입니다.</td></tr>
+<tr><th>시 교통관제센터</th><td>화면 벽, 밤 근무, 식은 커피.</td></tr>
+<tr><th>운하 거리와 다리</th><td>다리 아흔 개, 거리 마술, 수상택시, 밤의 물빛.</td></tr>
+<tr><th>시립 오페라 분장실</th><td>거울과 전구, 가발 머리들.</td></tr>
+<tr><th>수거선 부두</th><td>운하 끝. 쓰레기 수거선 '7호'와 크레인.</td></tr>
+<tr><th>갤러리 오브리</th><td>흰 벽과 유리 천장. 첫 한탕의 무대, 개막 파티.</td></tr>
+<tr><th>굴덴 은행 본점</th><td>3대째 이어 온 개인 은행. 대리석 홀과 지하 대여 금고.</td></tr>
+<tr><th>볼피 경매장</th><td>붉은 의자와 경매대.</td></tr>
+<tr><th>시립 미술관 복제품 전시실</th><td>유명한 그림의 복제품을 무료로 걸어 둔 방.</td></tr>
+<tr><th>자유항</th><td>호수 섬의 창고. 다리 하나와 등대. 처음엔 멀리 보이기만 합니다.</td></tr></table></section>
+<section id="people"><h2>등장인물 스무 명</h2>
+<p>연애할 수 있는 사람은 남자 열셋(♡)입니다. 크루 후보는 처음부터 크루가 아닙니다. 소문을 따라 찾아가 그 사람이 내건 조건을 맞추면 들어옵니다. 처음부터 모두가 당신에게 끌리지는 않습니다. 마음은 함께 겪은 큰일과 단둘의 밤에 한 칸씩 움직입니다. 여자 인물과는 우정까지 갑니다.</p><div class="fac" style="--fc:#cda55f"><h3>앙코르 크루<span class="en">ENCORE CREW</span></h3><p class="fdesc">문 닫은 소극장 앙코르를 은신처로 쓰는 크루. 처음엔 무대 기술자 요스트 하나뿐입니다. 나머지 아홉은 소문을 따라 찾아가, 저마다 내건 합류 조건을 맞춰야 들어옵니다.</p><div class="grid"><article class="person" data-img="images/people/joost-kran.webp"><div class="pname">요스트 크란<span class="age">44</span></div><div class="roman">JOOST KRAN</div><div class="role">앙코르 극장 무대 기술자. 처음부터 크루</div><p class="q">“큐 십칠. 셋, 둘, 하나. 놓치면 다 꼬여.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/elias-lenz.webp"><div class="pname">엘리아스 렌츠<span class="age">29</span></div><div class="roman">ELIAS LENZ</div><div class="role">시 교통관제센터 야간 관제원</div><div class="cond">합류 조건 · 계획이 예쁠 것</div><p class="q">“17번 카메라, 지금 너 보인다. 손 흔들지 마.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/mila-griff.webp"><div class="pname">밀라 그리프<span class="age">23</span></div><div class="roman">MILA GRIFF</div><div class="role">운하 다리 위 거리 마술사</div><div class="cond">합류 조건 · 앙코르 무대에서 공연 한 번</div><p class="q">“자, 잘 보세요. 없죠? 선배 지갑이에요.”</p></article><article class="person" data-img="images/people/sylvain-fard.webp"><div class="pname">실뱅 파르<span class="age">32</span></div><div class="roman">SYLVAIN FARD</div><div class="role">오페라에서 잘린 분장사</div><div class="cond">합류 조건 · 아무도 못 알아볼 무대</div><p class="q">“당신 얼굴은 너무 기억에 남아요. 고쳐야겠네요.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/dora-feltmann.webp"><div class="pname">도라 펠트만<span class="age">45</span></div><div class="roman">DORA FELTMANN</div><div class="role">피아노 조율사, 은퇴한 금고 장인</div><div class="cond">합류 조건 · 금고 주인이 나쁜 놈일 것</div><p class="q">“쉿. 아직 박자가 안 맞아요.”</p></article><article class="person" data-img="images/people/bruno-calco.webp"><div class="pname">브루노 칼코<span class="age">24</span></div><div class="roman">BRUNO CALCO</div><div class="role">미대 낙제생, 위조가 견습</div><div class="cond">합류 조건 · 그림을 다치게 하지 않을 것</div><p class="q">“이 붓질은 육십 년 된 거예요. 장담해요.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/otto-spielmann.webp"><div class="pname">오토 슈필만<span class="age">63</span></div><div class="roman">OTTO SPIELMANN</div><div class="role">운하가 장난감 수리공</div><div class="cond">합류 조건 · 사람 다치는 데 안 쓸 것</div><p class="q">“이건 장난감이야, 장난감. 감기는 세 바퀴만.”</p></article><article class="person" data-img="images/people/greta-spitz.webp"><div class="pname">그레타 슈피츠<span class="age">27</span></div><div class="roman">GRETA SPITZ</div><div class="role">첨탑·지붕 수리공</div><div class="cond">합류 조건 · 지붕 길이 있는 일</div><p class="q">“어젯밤 쓰레기배, 너희지? 지붕에서 다 봤어.”</p></article><article class="person" data-img="images/people/giorgio-barchetta.webp"><div class="pname">조르조 바르케타<span class="age">38</span></div><div class="roman">GIORGIO BARCHETTA</div><div class="role">운하 쓰레기 수거선 '7호' 선장</div><div class="cond">합류 조건 · 배를 재촉하지 않을 것</div><p class="q">“아무도 쓰레기배는 안 세워. 천천히 가.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/alban-barreau.webp"><div class="pname">알방 바로<span class="age">31</span></div><div class="roman">ALBAN BARREAU</div><div class="role">같은 배역은 두 번 안 하는 사기꾼</div><div class="cond">합류 조건 · 마음에 드는 배역</div><p class="q">“이번엔 누구로 할까요? 백작은 지겨운데.”</p><span class="love">♡ 연애할 수 있는 남자</span></article></div></div><div class="fac" style="--fc:#96aac8"><h3>시경과 보험<span class="en">LAW AND INSURANCE</span></h3><p class="fdesc">당신을 쫓는 두 사람. 하나는 첫 체포를 바라고, 하나는 보상금을 아끼려고 훔친 것을 되사 올 창구를 찾습니다.</p><div class="grid"><article class="person" data-img="images/people/dario-martello.webp"><div class="pname">다리오 마르텔로<span class="age">34</span></div><div class="roman">DARIO MARTELLO</div><div class="role">시경 미술품 도난 전담반장. 반원 없이 혼자</div><p class="q">“증거가 없으니 오늘은 커피만 마시죠.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/armin-klemm.webp"><div class="pname">아르민 클렘<span class="age">34</span></div><div class="roman">ARMIN KLEMM</div><div class="role">호숫가 상호보험 미술품 조사관</div><p class="q">“훔치신 분께 직접 묻는 게 빠르죠. 얼마면 돌려주시겠어요?”</p><span class="love">♡ 연애할 수 있는 남자</span></article></div></div><div class="fac" style="--fc:#c25a55"><h3>렌디트 앤드 파트너스<span class="en">RENDITE &amp; PARTNERS</span></h3><p class="fdesc">스스로를 '자산 회수 컨설팅'이라 부르는 도둑 회사. 회색 정장에 분기 실적. 같은 표적을 노리고, 당신을 인수할 신생 업체쯤으로 봅니다.</p><div class="grid"><article class="person" data-img="images/people/cornelis-rendite.webp"><div class="pname">코넬리스 렌디트<span class="age">36</span></div><div class="roman">CORNELIS RENDITE</div><div class="role">렌디트 앤드 파트너스 대표</div><p class="q">“이번 분기 회수 목표가 그 그림이에요. 겹치시네요.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/ivan-horvat.webp"><div class="pname">이반 호르바트<span class="age">30</span></div><div class="roman">IVAN HORVAT</div><div class="role">렌디트 앤드 파트너스 부대표. 장부와 현장</div><p class="q">“웨이터 일당 80. 그림 한 점. 너희랑 겹침. 끝.”</p><span class="love">♡ 연애할 수 있는 남자</span></article></div></div><div class="fac" style="--fc:#5a968c"><h3>자유항 이사회<span class="en">VERNIS FREEPORT BOARD</span></h3><p class="fdesc">호수 섬의 자유항을 돌리는 큰손들. 바라는 것은 보관증 값과 조용함입니다. 새로 온 도둑은 쓸 만한 장갑이고, 나중엔 막아야 할 상대입니다.</p><div class="grid"><article class="person" data-img="images/people/adriana-volpi.webp"><div class="pname">아드리아나 볼피<span class="age">48</span></div><div class="roman">ADRIANA VOLPI</div><div class="role">볼피 경매장 대표, 자유항 이사. 첫 의뢰인</div><p class="q">“그 그림, 호가는 육천. 망치는 당신이 두드리세요.”</p></article><article class="person" data-img="images/people/max-gulden.webp"><div class="pname">막스 굴덴<span class="age">29</span></div><div class="roman">MAX GULDEN</div><div class="role">굴덴 은행 3대 상속자</div><p class="q">“사실 백작이 아닌 거 알아요. 재밌잖아요.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/hannes-riegel.webp"><div class="pname">한네스 리겔<span class="age">39</span></div><div class="roman">HANNES RIEGEL</div><div class="role">자유항 경비 책임자</div><p class="q">“이 다리는 통행 금지입니다. 안은 묻지 않습니다.”</p><span class="love">♡ 연애할 수 있는 남자</span></article></div></div><div class="fac" style="--fc:#6ea5cd"><h3>운하 거리<span class="en">CANAL STREET</span></h3><p class="fdesc">다리 아흔 개 사이에 사는 사람들. 당신은 이들의 단골이고, 이야깃거리이고, 오랜만에 나타난 예고장입니다.</p><div class="grid"><article class="person" data-img="images/people/margot-fund.webp"><div class="pname">마고 푼트<span class="age">52</span></div><div class="roman">MARGOT FUND</div><div class="role">시청 분실물 보관소 소장. 장물과 일감</div><p class="q">“접수 번호 사백십칠. 서류 한 번에 적어 주세요.”</p></article><article class="person" data-img="images/people/achille-bruit.webp"><div class="pname">아실 브뤼<span class="age">31</span></div><div class="roman">ACHILLE BRUIT</div><div class="role">『베르니스 석간』 사교계 칼럼니스트</div><p class="q">“친애하는 도둑님, 초대 명단은 공짜예요. 오늘 밤 누구와 춤췄는지만 알려 주세요.”</p><span class="love">♡ 연애할 수 있는 남자</span></article><article class="person" data-img="images/people/agata-mondi.webp"><div class="pname">아가타 몬디<span class="age">66</span></div><div class="roman">AGATA MONDI</div><div class="role">시립 미술관 복원가</div><p class="q">“손이 예쁘네요. 무얼 여는 손이에요?”</p></article></div></div></section>
+<section id="start"><h2>시작하는 법</h2>
+<p>당신은 여자 설계자 도둑입니다. 1일째 밤, 앙코르 극장의 텅 빈 무대. 요스트가 객석 불을 하나 켜 두었고, 분실물 보관소의 마고가 '분실물' 도장이 찍힌 봉투를 들고 옵니다. 안에는 볼피 경매장의 의뢰서가 들어 있습니다. 받기 전에 마고는 보관소 장부에 올릴 '접수 신상'부터 적게 합니다. 한 번에 채워 보내면 그대로 캐릭터가 됩니다. 이름은 대화 프로필의 이름을 씁니다.</p>
+<div class="form">접수 신상 (분실물 보관소 장부용, 한 번에)
+나이 (이름은 프로필대로):
+예고장에 쓸 이름:
+겉 직업:
+특기:
+가진 것 (물건 몇 가지):
+기술:
+지키는 원칙 하나:
+도둑이 된 까닭:</div>
+<p>추천 프로필 셋(호텔 컨시어지, 보험 감정인, 철도 정비공) 가운데 하나를 골라 바로 시작해도 됩니다. 의뢰는 받아도, 미뤄도, 거절해도 됩니다.</p>
+<p>대사는 "큰따옴표", 행동은 *별표* 사이에 적어 주세요. 모델은 울트라챗 1.0, 최대 출력량은 3배를 권장합니다. 기록 칸이 잘리면 더 올려 주세요. 답이 끊기면 다시 생성하거나 하이퍼챗 1.0으로 바꿔 보세요. 채팅방 메뉴에서 '유저 사칭 방지'를 켜 주세요. 로맨스는 원하실 때만 진전됩니다. 엔딩은 100턴쯤부터 열립니다.</p>
+<table><tr><th>/요약</th><td>지금까지의 일과 현재 상황 정리</td></tr>
+<tr><th>/사칭교정</th><td>AI가 내 대사나 행동을 대신 썼을 때</td></tr>
+<tr><th>/작전판</th><td>지금 한탕의 표적과 빈칸을 한눈에</td></tr>
+<tr><th>/막간</th><td>하루를 접고 앙코르나 은방울에서 쉬기</td></tr>
+<tr><th>/한걸음</th><td>전개가 빠르거나 다들 너무 순할 때</td></tr>
+<tr><th>/쉬어가기</th><td>사건 없이 한숨 돌리는 장면</td></tr></table></section>
+<section id="stats"><h2>상태창의 숫자</h2>
+<p>응답 끝의 기록에 수치 넷이 한 줄로 찍힙니다.</p>
+<code class="ln">[스탯]: 자금 3000｜수배 10｜명성 0｜다침 0</code>
+<table><tr><th>자금</th><td>크루의 돈(두카트). 3,000에서 시작합니다. 극장 세와 살림으로 날마다 조금씩 나가고, 선금, 장비, 위장 신분에도 씁니다. 의뢰비, 마고를 거쳐 판 장물 값, 작은 일감으로 들어옵니다.</td></tr>
+<tr><th>수배</th><td>경찰의 눈. 새 얼굴이라 10에서 시작합니다. 예고장, 성공한 실행, 남긴 흔적, 들킨 얼굴, 실패로 오르고, 조용한 날과 알리바이로 내려갑니다. 높을수록 형사가 앙코르에 커피를 마시러 오는 날이 잦아집니다.</td></tr>
+<tr><th>명성</th><td>거리와 신문이 아는 이름. 0에서 시작합니다. 예고장을 보내고 성공하면 크게 오르고, 훔친 것을 사람에게 돌려줘도 오릅니다. 실패하면 깎입니다. 오를수록 만나 주는 사람이 늘고, 큰손들이 먼저 연락해 옵니다.</td></tr>
+<tr><th>다침</th><td>우리 손에 다친 사람의 수. 0에서 시작합니다. 묶기, 가두기, 재우기, 따돌리기는 다침이 아닙니다. 하나라도 생기면 크루의 말수가 줄고, 좋은 엔딩이 닫힙니다.</td></tr></table>
+<p>지금 한탕의 진행은 [한탕] 줄에 찍힙니다. 정보는 다섯 조각 중 몇 개, 인력은 필요한 자리 중 몇 자리, 준비는 네 가지 중 몇 가지를 채웠는지 보여 주고, 예고장을 보냈으면 ✉가 붙습니다.</p>
+<code class="ln">[한탕]: 오브리 〈호수의 아침〉｜정보 0/5｜인력 0/3｜준비 0/4｜예고장 미정</code>
+<table><tr><th>[석간]</th><td>방금 일을 다음 날 『베르니스 석간』 1면 제목처럼 부풀려 적습니다. 진심이 오가는 장면에서는 '(기사 없음)'이 됩니다.</td></tr>
+<tr><th>[크루]</th><td>크루가 된 사람과 맡은 자리. 이번 실행에 넣은 사람 앞에 ★이 붙습니다.</td></tr></table></section>
+<section id="bond"><h2>관계의 변화</h2>
+<p>[인연] 줄의 이모지는 인물이 당신을 어떻게 생각하는지 나타냅니다. 처음엔 사람마다 다른 칸에서 시작해, 큰일을 함께 겪거나 단둘이 뜻있는 시간을 보낼 때 한 칸씩 달라집니다. 하루에 한 칸까지입니다. 😳 연모와 🥰 사랑은 마음을 연(🗝️) 남자에게만 찾아옵니다.</p>
+<ul class="ladder"><li><span class="em">😡</span><span class="lb">적대</span></li><li><span class="em">😒</span><span class="lb">냉담</span></li><li><span class="em">🔒</span><span class="lb">경계</span></li><li><span class="em">🤔</span><span class="lb">탐색</span></li><li><span class="em">😐</span><span class="lb">중립</span></li><li><span class="em">🙂</span><span class="lb">호감</span></li><li><span class="em">🤝</span><span class="lb">신뢰</span></li><li><span class="em">😳</span><span class="lb">연모</span></li><li><span class="em">🥰</span><span class="lb">사랑</span></li></ul>
+<p class="key">🗝️ 이 사람은 당신에게 숨겨 둔 얼굴을 보였습니다.</p></section>
+<section id="do"><h2>할 수 있는 일</h2>
+<ul><li>소문을 따라 크루 후보를 찾아가 합류 조건 맞추기</li>
+<li>칼럼니스트의 초대 명단, 변장 정찰, 뒷조사로 정보 조각 모으기</li>
+<li>앙코르 무대 위에서 리허설하기</li>
+<li>예고장을 보낼지 말지 정하기</li>
+<li>실행 밤 지휘하기, 틀어진 일을 즉흥으로 메우기</li>
+<li>몫 나누기, 뒤처리, 마고의 일감판에서 작은 일 받기</li>
+<li>커피만 마시자는 형사, 얼마면 돌려주겠냐는 보험 조사관 상대하기</li>
+<li>쉬는 날 앙코르의 빈 객석이나 은방울 라운지에서 누군가와 시간 보내기</li></ul>
+<p>운하의 밤 물빛, 붉은 막이 드리운 빈 객석, 샹들리에 아래의 개막 파티. 서술자는 은근히 들뜬 극장 해설자의 목소리로 한탕을 적습니다. 아무도 죽지 않고 총도 나오지 않습니다. 사람을 때리지 않고, 묶고 가두고 재우고 따돌리는 데서 멈추는 것이 이 크루의 원칙입니다.</p>
+<div class="enter"><a class="play off" aria-disabled="true">공개 예정</a></div></section>
+</main>
+<footer><p class="last">"거기가 네 자리야. 리허설부터 해."</p>
+<p>가상의 이야기이며 실존 인물·단체·사건과 관계없습니다. 도시, 은행, 경매장, 미술관, 그림은 모두 지어낸 것이고, 범행 묘사는 이야기 속 장면일 뿐입니다. 등장인물은 전원 성인입니다.</p>
+<p class="hubline"><a href="https://quinnlee2001.github.io/">QuinnlyIRL의 다른 이야기 보기 →</a></p></footer>
+<script>
+(function(){var g=document.getElementById('gate');
+document.getElementById('open').addEventListener('click',function(){g.classList.add('open');setTimeout(function(){g.classList.add('gone');},2200);});})();
+</script>
+</body></html>
